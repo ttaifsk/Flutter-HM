@@ -9,9 +9,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const HomeScreen(),
+      home: HomeScreen(),
     );
   }
 }
@@ -24,8 +24,8 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text("My First Flutter App"),
-        backgroundColor: Colors.teal,
-        centerTitle: true, // AppBar parameter
+        backgroundColor: Color.fromARGB(255, 142, 62, 199),
+        centerTitle: true,
       ),
       body: Center(
         child: Column(
@@ -34,10 +34,10 @@ class HomeScreen extends StatelessWidget {
             Container(
               width: 250,
               height: 120,
-              color: Colors.amber,
+              color: Color.fromARGB(255, 239, 179, 210),
               child: const Center(
                 child: Text(
-                  "Hello Flutter",
+                  "Thursday",
                   style: TextStyle(fontSize: 20),
                 ),
               ),
@@ -46,13 +46,13 @@ class HomeScreen extends StatelessWidget {
             Container(
               width: 250,
               height: 120,
-              color: Colors.purple,
+              color: Color.fromARGB(255, 176, 39, 135),
               child: const Center(
                 child: Text(
-                  "One Screen App",
+                  "22 January 2026",
                   style: TextStyle(
                     fontSize: 18,
-                    color: Colors.white,
+                    color: Color.fromARGB(255, 179, 230, 253),
                   ),
                 ),
               ),
